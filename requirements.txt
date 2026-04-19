@@ -1,0 +1,5 @@
+pocketoptionapi_async @ git+https://github.com/ChipaDevTeam/PocketOptionAPI.git
+telethon
+customtkinter
+python-dotenv
+pandas
